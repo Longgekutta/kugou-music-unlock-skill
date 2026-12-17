@@ -5,6 +5,8 @@ description: 把酷狗音乐加密文件（.kgg / .kgm / .kgma / .vpr，酷狗 A
 
 # 酷狗加密音乐解密 + 批量转兼容 MP3（Termux / Android）
 
+> 仓库: https://github.com/Longgekutta/kugou-music-unlock-skill
+
 **一条命令**：
 
 ```bash
